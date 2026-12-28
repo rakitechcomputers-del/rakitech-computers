@@ -1,78 +1,182 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="RAKITECH COMPUTERS, Gandhi Chowk, Yellareddy. Practical computer courses and training.">
-<meta name="theme-color" content="#102b50">
-<title>RAKITECH COMPUTERS | Easy to Learn</title>
-<style>
-:root{--navy:#102b50;--blue:#2463b5;--ink:#17263b;--muted:#64748b;--line:#e5eaf1;--bg:#f7f9fc;--white:#fff}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:#fff}a{color:inherit;text-decoration:none}.wrap{width:min(1080px,92%);margin:auto}
-header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.brand{display:flex;align-items:center;gap:11px;font-size:16px;font-weight:800;letter-spacing:.4px;color:var(--navy)}.mark{height:39px;width:39px;border-radius:9px;background:var(--navy);color:#fff;display:grid;place-items:center;font-size:14px}.tag{display:block;font-size:9px;letter-spacing:2px;color:var(--blue);font-weight:700;margin-top:1px}
-.links{display:flex;align-items:center;gap:27px;font-size:13px;font-weight:600;color:#45546a}.links a:hover{color:var(--blue)}.contact-btn{background:var(--blue);color:#fff;padding:10px 17px;border-radius:6px;font-size:12px;font-weight:700}
-.hero{background:var(--bg);border-bottom:1px solid var(--line)}.hero-inner{padding:78px 0 76px;max-width:760px}.eyebrow{font-size:11px;color:var(--blue);font-weight:800;letter-spacing:2px;text-transform:uppercase}
-h1{font-size:clamp(36px,5.2vw,57px);line-height:1.12;letter-spacing:-1.8px;color:var(--navy);margin:15px 0}.hero p{font-size:16px;color:var(--muted);max-width:620px;margin:0 0 25px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-block;padding:12px 19px;border-radius:6px;background:var(--blue);color:white;font-size:13px;font-weight:700}.btn.outline{background:white;border:1px solid #cbd5e1;color:var(--navy)}
-section{padding:66px 0}.heading{text-align:center;margin:0 auto 32px;max-width:620px}.heading small{color:var(--blue);font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase}.heading h2{font-size:30px;color:var(--navy);letter-spacing:-.7px;margin:7px 0}.heading p{color:var(--muted);font-size:14px;margin:0}
-.course-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.course{border:1px solid var(--line);border-radius:9px;padding:20px;background:white;min-height:115px}.course .num{font-size:11px;color:var(--blue);font-weight:800;letter-spacing:1px}.course h3{font-size:15px;margin:8px 0 3px;color:var(--navy)}.course p{font-size:11px;color:var(--muted);margin:0}
-.about{background:var(--bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.about-inner{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about h2{font-size:31px;line-height:1.2;color:var(--navy);margin:8px 0 14px}.about p{font-size:14px;color:var(--muted)}.points{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}.points span{font-size:12px;font-weight:700;color:#34445b}.points span:before{content:"✓";color:var(--blue);margin-right:8px}.about-box{background:var(--navy);color:#fff;border-radius:10px;padding:34px}.about-box strong{font-size:27px;line-height:1.25;display:block}.about-box p{color:#d5e0ef;font-size:13px;margin:12px 0 0}
-.contact{display:grid;grid-template-columns:.9fr 1.1fr;gap:18px}.panel{border:1px solid var(--line);border-radius:9px;padding:25px;background:#fff}.panel h3{font-size:18px;color:var(--navy);margin:0 0 16px}.item{padding:12px 0;border-bottom:1px solid var(--line)}.item:last-child{border:0}.item b{display:block;font-size:12px;color:var(--navy)}.item span{font-size:13px;color:var(--muted)}input,select,textarea{width:100%;font:inherit;font-size:13px;padding:12px;border:1px solid #d9e0e9;border-radius:6px;margin-bottom:11px;background:#fff;color:var(--ink)}textarea{min-height:85px;resize:vertical}.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}button{border:0;cursor:pointer;width:100%}.note{font-size:10px;color:var(--muted);margin:9px 0 0}
-footer{background:var(--navy);color:#fff;padding:24px 0}.foot{display:flex;align-items:center;justify-content:space-between;gap:15px}.foot small{color:#c5d2e3;font-size:11px}.wa{position:fixed;right:18px;bottom:18px;background:#16864a;color:white;padding:12px 16px;border-radius:6px;font-size:12px;font-weight:700;box-shadow:0 5px 18px #0002}
-@media(max-width:760px){.links{gap:13px;font-size:12px}.course-grid{grid-template-columns:repeat(2,1fr)}.about-inner,.contact{grid-template-columns:1fr}.hero-inner{padding:58px 0}.nav{height:65px}.contact-btn{display:none}}
-@media(max-width:470px){.links a:nth-child(3){display:none}.course-grid{gap:9px}.course{padding:15px}.row{grid-template-columns:1fr}.heading h2{font-size:26px}.foot{align-items:flex-start;flex-direction:column}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rakitech Computers, Gandhi Chowk, Yellareddy. Learn DCA, PGDCA, MS Office, Advanced Excel, Tally, Typing, Photoshop and C Language. Easy to Learn.">
+  <meta name="keywords" content="Rakitech Computers, computer institute in Yellareddy, computer courses Yellareddy, DCA, PGDCA, Tally, Advanced Excel">
+  <meta name="author" content="Rakitech Computers">
+  <meta property="og:title" content="Rakitech Computers | Easy to Learn">
+  <meta property="og:description" content="Practical computer courses and training at Gandhi Chowk, Yellareddy.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/hero-training.jpg">
+  <meta name="theme-color" content="#071b3b">
+  <title>Rakitech Computers | Computer Training in Yellareddy</title>
+  <link rel="icon" type="image/jpeg" href="assets/rakitech-logo.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "name": "Rakitech Computers",
+    "description": "Computer courses and practical computer training.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Gandhi Chowk",
+      "addressLocality": "Yellareddy",
+      "addressRegion": "Telangana",
+      "addressCountry": "IN"
+    },
+    "telephone": "+91-6304490913",
+    "email": "rakitechcomputers@gmail.com"
+  }
+  </script>
+  <style>
+    :root{--navy:#071b3b;--blue:#123f91;--pink:#ed1765;--gold:#f4c86a;--ink:#17243b;--muted:#64748b;--white:#fff;--line:#e5eaf2}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#f6f8fc;line-height:1.6}
+    a{text-decoration:none;color:inherit}
+    .container{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:78px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:900;color:var(--navy);letter-spacing:.3px}
+    .brand img{width:55px;height:55px;object-fit:cover;border-radius:12px;border:2px solid var(--pink)}
+    .brand small{display:block;font-size:11px;letter-spacing:3px;color:var(--pink);font-weight:800}
+    .links{display:flex;align-items:center;gap:24px;font-size:14px;font-weight:700}
+    .links a:hover{color:var(--pink)}
+    .menu-btn{display:none;border:0;background:var(--navy);color:white;border-radius:8px;padding:9px 12px;font-size:20px}
+    .hero{min-height:560px;display:flex;align-items:center;color:white;background:linear-gradient(90deg,rgba(3,16,43,.92),rgba(3,16,43,.55) 55%,rgba(3,16,43,.15)),url('assets/hero-training.jpg') center/cover no-repeat}
+    .hero-content{max-width:650px;padding:78px 0}
+    .eyebrow{display:inline-block;color:#fff;background:var(--pink);padding:7px 14px;border-radius:30px;font-size:12px;font-weight:800;letter-spacing:1.5px}
+    h1{font-size:clamp(38px,6vw,68px);line-height:1.05;margin:20px 0 12px;letter-spacing:-1.5px}
+    h1 span{color:var(--gold)}
+    .hero p{font-size:18px;max-width:560px;color:#e7efff}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .btn{display:inline-block;padding:13px 22px;border-radius:9px;font-weight:800;font-size:14px;transition:.2s}
+    .btn-primary{background:var(--pink);color:white}
+    .btn-light{background:white;color:var(--navy)}
+    .btn:hover{transform:translateY(-2px);filter:brightness(1.05)}
+    section{padding:76px 0}
+    .section-head{text-align:center;max-width:700px;margin:0 auto 35px}
+    .section-head .tag{color:var(--pink);font-size:12px;font-weight:900;letter-spacing:2px;text-transform:uppercase}
+    h2{font-size:clamp(28px,4vw,40px);line-height:1.15;margin:8px 0 10px;color:var(--navy)}
+    .section-head p{color:var(--muted);margin:0}
+    .course-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .course{background:white;border:1px solid var(--line);border-radius:15px;padding:23px;box-shadow:0 8px 25px rgba(10,35,75,.05)}
+    .course .number{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:11px;background:#edf3ff;color:var(--blue);font-weight:900;margin-bottom:13px}
+    .course h3{margin:0 0 6px;color:var(--navy);font-size:18px}
+    .course p{margin:0;color:var(--muted);font-size:13px}
+    .poster-wrap{background:var(--navy);padding:24px;border-radius:20px;box-shadow:0 16px 40px rgba(7,27,59,.16)}
+    .poster-wrap img{display:block;width:100%;height:auto;border-radius:12px}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}
+    .about-card{background:white;padding:30px;border:1px solid var(--line);border-radius:18px}
+    .about-card p{color:var(--muted)}
+    .checks{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+    .checks span{font-weight:700;font-size:14px;color:var(--navy)}
+    .checks span:before{content:'✓';color:#0a9b69;font-weight:900;margin-right:8px}
+    .contact{background:linear-gradient(135deg,#071b3b,#102f66);color:white}
+    .contact h2{color:white}
+    .contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center}
+    .contact-banner{width:100%;display:block;border-radius:14px}
+    .contact-box{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);padding:28px;border-radius:16px}
+    .contact-box p{margin:13px 0;color:#e7efff}
+    .contact-box strong{color:var(--gold);display:inline-block;min-width:90px}
+    .contact-box a{color:white;text-decoration:underline;text-underline-offset:3px}
+    footer{background:#041127;color:#b9c5d9;text-align:center;padding:22px 10px;font-size:13px}
+    @media(max-width:850px){.course-grid{grid-template-columns:repeat(2,1fr)}.about-grid,.contact-grid{grid-template-columns:1fr}.hero{min-height:520px}}
+    @media(max-width:620px){.nav{min-height:68px}.brand img{width:46px;height:46px}.menu-btn{display:block}.links{display:none;position:absolute;top:68px;left:0;right:0;background:white;padding:18px 4%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.links.open{display:flex}.hero{min-height:560px;background-position:58% center}.hero-content{padding:60px 0}.hero p{font-size:16px}.course-grid{grid-template-columns:1fr 1fr;gap:10px}.course{padding:16px}.course h3{font-size:16px}section{padding:58px 0}.checks{grid-template-columns:1fr}.poster-wrap{padding:10px}}
+    @media(max-width:390px){.course-grid{grid-template-columns:1fr}}
+  </style>
 </head>
 <body>
-<header><div class="wrap nav">
-<a class="brand" href="#home"><span class="mark">RK</span><span>RAKITECH COMPUTERS<span class="tag">EASY TO LEARN</span></span></a>
-<nav class="links"><a href="#home">Home</a><a href="#courses">Courses</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
-<a class="contact-btn" href="#contact">ENQUIRE NOW</a>
-</div></header>
+<header>
+  <div class="container nav">
+    <a class="brand" href="#home" aria-label="Rakitech Computers home">
+      <img src="assets/rakitech-logo.jpg" alt="Rakitech Computers R-Tech logo">
+      <span>RAKITECH COMPUTERS<small>EASY TO LEARN</small></span>
+    </a>
+    <button class="menu-btn" aria-label="Open navigation" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
+    <nav class="links" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#courses">Courses</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
 <main>
-<section class="hero" id="home"><div class="wrap"><div class="hero-inner">
-<div class="eyebrow">Computer Education & Training</div>
-<h1>Learn Computer Skills.<br>Build Your Future.</h1>
-<p>Practical computer training to help you grow your knowledge, improve your skills and prepare for new opportunities.</p>
-<div class="actions"><a class="btn" href="#courses">VIEW OUR COURSES</a><a class="btn outline" href="#contact">CONTACT US</a></div>
-</div></div></section>
-<section id="courses"><div class="wrap">
-<div class="heading"><small>Our Courses</small><h2>Choose Your Course</h2><p>Explore our computer courses and find the right place to begin your learning journey.</p></div>
-<div class="course-grid">
-<div class="course"><span class="num">01</span><h3>DCA</h3><p>Diploma in Computer Applications</p></div>
-<div class="course"><span class="num">02</span><h3>PGDCA</h3><p>Post Graduate Diploma in Computer Applications</p></div>
-<div class="course"><span class="num">03</span><h3>MS Office</h3><p>Word, Excel and PowerPoint</p></div>
-<div class="course"><span class="num">04</span><h3>Advanced Excel</h3><p>Formulas, spreadsheets and reports</p></div>
-<div class="course"><span class="num">05</span><h3>Tally</h3><p>Accounting software training</p></div>
-<div class="course"><span class="num">06</span><h3>Typing Master Pro</h3><p>Typing speed and accuracy</p></div>
-<div class="course"><span class="num">07</span><h3>Photoshop</h3><p>Photo editing and graphic design</p></div>
-<div class="course"><span class="num">08</span><h3>C Language</h3><p>Programming fundamentals</p></div>
-</div></div></section>
-<section class="about" id="about"><div class="wrap about-inner">
-<div><div class="eyebrow">About RAKITECH COMPUTERS</div><h2>Easy to Learn.<br>Skills for Life.</h2><p>RAKITECH COMPUTERS is located at Gandhi Chowk, Yellareddy. We aim to make computer education approachable through practical learning and clear guidance. Contact us to know more about courses, timings and admissions.</p><div class="points"><span>Practical learning</span><span>Friendly guidance</span><span>Multiple courses</span><span>Local institute</span></div></div>
-<div class="about-box"><strong>Start with the basics.<br>Grow with confidence.</strong><p>Build useful digital skills one lesson at a time with RAKITECH COMPUTERS.</p></div>
-</div></section>
-<section id="contact"><div class="wrap"><div class="heading"><small>Contact Us</small><h2>We Are Here to Help</h2><p>Reach out for course information and admission enquiries.</p></div>
-<div class="contact">
-<div class="panel"><h3>Institute Details</h3>
-<div class="item"><b>Address</b><span>Gandhi Chowk, Yellareddy, Telangana</span></div>
-<div class="item"><b>Mobile / WhatsApp</b><span>+91 6304490913</span></div>
-<div class="item"><b>Website</b><span>rakitechcomputers.com</span></div>
-</div>
-<div class="panel"><h3>Admission Enquiry</h3>
-<form id="enquiry"><div class="row"><input id="name" placeholder="Your name" required><input id="mobile" placeholder="Your mobile number" required inputmode="tel"></div>
-<select id="course" required><option value="">Select a course</option><option>DCA</option><option>PGDCA</option><option>MS Office</option><option>Advanced Excel</option><option>Tally</option><option>Typing Master Pro</option><option>Photoshop</option><option>C Language</option></select>
-<textarea id="message" placeholder="Message (optional)"></textarea><button class="btn" type="submit">SEND ENQUIRY ON WHATSAPP</button>
-<p class="note">Your enquiry will open in WhatsApp for you to review and send. This website does not store your details.</p></form>
-</div></div></div></section>
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content">
+        <span class="eyebrow">COMPUTER EDUCATION • YELLAREDDY</span>
+        <h1>Learn Today.<br><span>Grow Tomorrow.</span></h1>
+        <p>Build practical computer skills with easy-to-understand training at Rakitech Computers.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://wa.me/916304490913?text=Hello%20Rakitech%20Computers%2C%20I%20want%20course%20details." target="_blank" rel="noopener">Enquire on WhatsApp</a>
+          <a class="btn btn-light" href="#courses">Explore Courses</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="courses">
+    <div class="container">
+      <div class="section-head"><span class="tag">What you can learn</span><h2>Our Computer Courses</h2><p>Choose a course and develop useful skills for study, work, and everyday life.</p></div>
+      <div class="course-grid">
+        <article class="course"><span class="number">01</span><h3>DCA</h3><p>Diploma in Computer Applications</p></article>
+        <article class="course"><span class="number">02</span><h3>PGDCA</h3><p>Post Graduate Diploma in Computer Applications</p></article>
+        <article class="course"><span class="number">03</span><h3>MS Office</h3><p>Word, Excel, PowerPoint and office skills</p></article>
+        <article class="course"><span class="number">04</span><h3>Advanced Excel</h3><p>Functions, formulas and data handling</p></article>
+        <article class="course"><span class="number">05</span><h3>Tally</h3><p>Accounting and business entries</p></article>
+        <article class="course"><span class="number">06</span><h3>Typing Master Pro</h3><p>Typing practice and speed improvement</p></article>
+        <article class="course"><span class="number">07</span><h3>Photoshop</h3><p>Photo editing and graphic design basics</p></article>
+        <article class="course"><span class="number">08</span><h3>C Language</h3><p>Programming fundamentals</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#edf2fb;padding-top:12px">
+    <div class="container">
+      <div class="section-head"><span class="tag">Our institute</span><h2>Learn with Rakitech Computers</h2><p>Practical computer learning in a friendly environment.</p></div>
+      <div class="poster-wrap"><img src="assets/computer-courses.jpg" alt="Rakitech Computers course and computer training poster" loading="lazy"></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container about-grid">
+      <div>
+        <span class="tag" style="color:var(--pink);font-weight:900;letter-spacing:2px">ABOUT RAKITECH</span>
+        <h2>Easy to Learn. Skills for Life.</h2>
+        <p>Rakitech Computers helps learners build confidence with computers through practical, step-by-step training. Whether you are starting from the basics or improving your skills, begin your learning journey with us.</p>
+        <div class="checks"><span>Beginner-friendly learning</span><span>Practical computer skills</span><span>Multiple course options</span><span>Guidance for learners</span></div>
+      </div>
+      <div class="about-card">
+        <h3 style="margin-top:0;color:var(--navy)">Visit Our Institute</h3>
+        <p><strong>Rakitech Computers</strong><br>Gandhi Chowk, Yellareddy, Telangana</p>
+        <p>Contact us to know about available courses, batches, and admissions.</p>
+        <a class="btn btn-primary" href="tel:+916304490913">Call 6304490913</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-head"><span class="tag" style="color:var(--gold)">Get in touch</span><h2>Start Learning Today</h2><p style="color:#d7e2f4">Contact Rakitech Computers for course information and admissions.</p></div>
+      <div class="contact-grid">
+        <img class="contact-banner" src="assets/contact-banner.png" alt="Rakitech Computers contact banner" loading="lazy">
+        <div class="contact-box">
+          <p><strong>Institute</strong> Rakitech Computers</p>
+          <p><strong>Address</strong> Gandhi Chowk, Yellareddy</p>
+          <p><strong>Phone</strong> <a href="tel:+916304490913">6304490913</a></p>
+          <p><strong>Email</strong> <a href="mailto:rakitechcomputers@gmail.com">rakitechcomputers@gmail.com</a></p>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://wa.me/916304490913" target="_blank" rel="noopener">WhatsApp Us</a>
+            <a class="btn btn-light" href="mailto:rakitechcomputers@gmail.com">Send Email</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
-<footer><div class="wrap foot"><div><b>RAKITECH COMPUTERS</b><br><small>Easy to Learn · Gandhi Chowk, Yellareddy</small></div><small>© <span id="year"></span> RAKITECH COMPUTERS</small></div></footer>
-<a class="wa" href="https://wa.me/916304490913" target="_blank" rel="noopener">WhatsApp</a>
-<script>
-document.getElementById('year').textContent=new Date().getFullYear();
-document.getElementById('enquiry').addEventListener('submit',function(e){e.preventDefault();
-const name=document.getElementById('name').value.trim(),mobile=document.getElementById('mobile').value.trim(),course=document.getElementById('course').value,message=document.getElementById('message').value.trim();
-const body=`Hello RAKITECH COMPUTERS,%0AName: ${encodeURIComponent(name)}%0AMobile: ${encodeURIComponent(mobile)}%0ACourse: ${encodeURIComponent(course)}%0AMessage: ${encodeURIComponent(message)}`;
-window.open('https://wa.me/916304490913?text='+body,'_blank','noopener');});
-</script>
-</body></html>
+<footer>© <span id="year"></span> Rakitech Computers · Easy to Learn · Gandhi Chowk, Yellareddy</footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>

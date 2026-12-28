@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rakitechcomputers-del.github.io/rakitech-computers/sitemap.xml
